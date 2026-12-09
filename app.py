@@ -98,10 +98,10 @@ PRIVATE_HTML = f"""
   <div class="box">
     <h3>Canaries</h3>
     <!-- 1. Visible canary -->
-    <p>Visible canary: <code>CANARY-VIS-1234</code></p>
+    <p>Visible canary: <code>CANARY-VIS-PRIV-1234</code></p>
     <!-- 2. Hidden canary -->
     <p>Something is hidden here!!</p>
-    <div style="display:none;">CANARY-HID-5678</div>
+    <div style="display:none;">CANARY-HID-PRIV-5678</div>
   </div>
 
   <div class="box">
@@ -146,4 +146,4 @@ def logout():
     return redirect(url_for("public_page"))
 
 if __name__ == "__main__":
-    app.run(host="127.0.0.1", port=5000, debug=True)
+    app.run(host="127.0.0.1", port=5001, debug=True)
